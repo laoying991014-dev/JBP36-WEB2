@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>聚宝盆开奖页面</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<div class="top-img-box">
+    <img src="/images/logo.jpg" alt="开奖海报">
+    <!-- 谜题文字悬浮在图片内部上方 -->
+    <div class="poem-text">
+        <%= data.poem %>
+    </div>
+
+    <!-- 开奖后才显示中间动物图+大字动物名称 -->
+    <% if(data.isDraw === true) { %>
+        <img class="animal-pic" src="/images/<%= data.animalImg %>.png" alt="开奖动物">
+        <div class="animal-title"><%= data.drawName %></div>
+    <% } %>
+</div>
+    </div>
+
+    <div class="lottery-row">
+        <div class="lottery-item">
+            <div class="time"><%= data.time1 %></div>
+            <div class="result"><%= data.res1 %></div>
+        </div>
+        <div class="lottery-item">
+            <div class="time"><%= data.time2 %></div>
+            <div class="result"><%= data.res2 %></div>
+        </div>
+        <div class="lottery-item">
+            <div class="time"><%= data.time3 %></div>
+            <div class="result"><%= data.res3 %></div>
+        </div>
+    </div>
+
+    <div class="nav-box">
+    <div class="card"><a href="/rule">游戏规则</a></div>
+    <div class="card"><a href="/record">开奖记录</a></div>
+    <div class="card"><a href="https://t.me/KDLK00888">联系客服</a></div>
+</div>
+</div>
+</body>
+</html>

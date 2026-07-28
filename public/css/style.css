@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background: #f5f1e6;
+    font-family: "宋体", SimSun, serif;
+    font-weight: bold;
+    padding:30px 15px;
+}
+.main-box{
+    max-width:420px;
+    margin:0 auto;
+}
+.top-img-box{
+    position: relative;
+}
+.top-img-box img{
+    width:100%;
+    display:block;
+}
+/* 图片内谜题文字 */
+.poem-text{
+    position: absolute;
+    top: 20px;
+    left: 0;
+    right: 0;
+    text-align: center;
+    font-family: "宋体", SimSun, serif;
+    font-weight: bold;
+    font-size: 24px;
+    color: #000;
+    line-height: 1.6;
+}
+/* 开奖三大块样式 */
+.lottery-row{
+    display: flex;
+    gap: 6px;
+    margin-top: 12px;
+}
+.lottery-item{
+    flex: 1;
+    background: #e9dfc3;
+    text-align: center;
+    padding: 16px 4px;
+    border-radius: 8px;
+    font-family: "宋体", SimSun, serif;
+    font-weight: bold;
+}
+.lottery-item .time{
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+.lottery-item .result{
+    font-size: 40px;
+}
+/* 底部导航按钮容器 */
+.nav-box{
+    display: flex;
+    gap: 6px;
+    margin-top: 20px;
+}
+/* 小卡片按钮，和开奖同色系、圆角，尺寸更小 */
+.card{
+    flex: 1;
+    background: #e9dfc3;
+    border-radius: 8px;
+    text-align: center;
+    padding: 10px 0;
+}
+.card a{
+    font-family: "宋体", SimSun, serif;
+    font-weight: bold;
+    font-size: 20px;
+    color: #000;
+    text-decoration: none;
+}
